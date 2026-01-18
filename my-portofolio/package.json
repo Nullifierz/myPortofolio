@@ -1,0 +1,23 @@
+{
+  "name": "my-portofolio",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@sanity/astro": "^3.2.11",
+    "@sanity/client": "^7.14.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "astro": "^5.16.11",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-is": "^19.2.3",
+    "sanity": "^5.4.0",
+    "styled-components": "^6.3.8",
+    "tailwindcss": "^4.1.18"
+  }
+}
